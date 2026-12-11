@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>CAYTHUE.COM | Roblox Services</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">⚔</span><span>CAYTHUE<span class="accent">.COM</span><small>ROBLOX SERVICE STORE</small></span></a>
+  <nav><a href="#dich-vu">Dịch vụ</a><a href="#don-hang">Đơn hàng</a><a href="#huong-dan">Hướng dẫn</a></nav>
+  <button class="outline" id="loginBtn">Tài khoản</button>
+</header>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">✦ SHOP DỊCH VỤ ROBLOX ✦</div>
+    <h1>Nâng cấp hành trình<br><span class="gradient">Roblox của bạn.</span></h1>
+    <p>Chọn dịch vụ, gửi yêu cầu và theo dõi tiến độ ngay trên website.</p>
+    <a class="primary" href="#dich-vu">Khám phá dịch vụ <span>→</span></a>
+    <div class="stats"><div><b>24/7</b><small>Gửi yêu cầu</small></div><div><b>Rõ ràng</b><small>Bảng giá</small></div><div><b>An toàn</b><small>Không hỏi mật khẩu</small></div></div>
+  </div>
+  <div class="hero-art"><div class="orb orb1"></div><div class="orb orb2"></div><div class="game-card"><div class="game-icon">🍍</div><div class="game-title">ROBLOX<br><b>BLOX FRUITS</b></div><div class="game-line"></div><span class="game-tag">SERVICE CENTER</span></div><div class="floating f1">⚡ LEVEL UP</div><div class="floating f2">✦ PREMIUM SERVICE</div></div>
+</section>
+<main>
+  <section class="section" id="dich-vu">
+    <div class="section-head"><div><div class="eyebrow">DANH MỤC</div><h2>Dịch vụ nổi bật</h2><p>Chọn dịch vụ để xem giá và gửi đơn.</p></div><span class="live"><i></i> Đang nhận yêu cầu</span></div>
+    <div class="filters" id="filters"></div>
+    <div class="service-grid" id="services"></div>
+  </section>
+  <section class="section split" id="don-hang">
+    <div><div class="eyebrow">THEO DÕI</div><h2>Đơn hàng của bạn</h2><p class="muted">Nhập mã đơn để xem thông tin trên thiết bị này.</p></div>
+    <div class="track-box"><label for="trackCode">Mã đơn hàng</label><div class="track-row"><input id="trackCode" placeholder="Ví dụ: CT-123456"><button class="primary" id="trackBtn">Tra cứu</button></div><div id="trackResult" class="result muted">Đơn hàng mới sẽ xuất hiện sau khi bạn gửi yêu cầu.</div></div>
+  </section>
+  <section class="section guide" id="huong-dan">
+    <div class="eyebrow">3 BƯỚC ĐƠN GIẢN</div><h2>Cách đặt dịch vụ</h2>
+    <div class="steps"><article><b>01</b><h3>Chọn dịch vụ</h3><p>Xem danh mục và mức giá được niêm yết.</p></article><article><b>02</b><h3>Gửi yêu cầu</h3><p>Điền tên Roblox và thông tin cần thiết. Không gửi mật khẩu.</p></article><article><b>03</b><h3>Theo dõi đơn</h3><p>Lưu mã đơn để kiểm tra trạng thái xử lý.</p></article></div>
+  </section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">⚔</span><span>CAYTHUE<span class="accent">.COM</span><small>ROBLOX SERVICE STORE</small></span></a><p>© 2026 CAYTHUE.COM · Website mẫu độc lập, không liên kết với Roblox.</p></footer>
+
+<div class="modal-backdrop" id="modal">
+ <div class="modal">
+  <button class="close" id="closeModal">×</button>
+  <div id="modalContent"></div>
+ </div>
+</div>
+<script src="app.js"></script>
+</body></html>
